@@ -1,0 +1,14 @@
+{
+    "data":[{
+        "url":"https://www.practiceqaautomation.com/tickets",
+        "city":"London",
+        "movie_name":"Nebula Drift",
+        "full_name":"lakshit mahajan",
+        "email":"ellele@gmail.com",
+        "phone":"7878394747",
+        "card_number":"4242424242424242",
+        "exp":"11/97",
+        "cvv":"341",
+        "otp":"000000"
+    }]
+}
